@@ -18,11 +18,11 @@ I build realtime systems that connect people, robots and AI.
 
 ## Stack
 
-React, TypeScript, JavaScript, Node.js, Python, Django · WebSocket, WebRTC · OpenAI Realtime API · AWS, Docker, Linux
+React, Vue, TypeScript, JavaScript, Node.js, Python, Django · WebSocket, WebRTC · OpenAI Realtime API · AWS, Docker, Linux
 
 ## Education
 
-- M.S. Computer Science, Georgia Tech (OMSCS), 2027
+- M.S. Computer Science, Georgia Tech (OMSCS), starting January 2027
 - B.S. Computer Science, Universidade Estadual do Piauí, 2025
 
 [LinkedIn](https://www.linkedin.com/in/edilson-morais) · moraisbritoedilson@gmail.com
