@@ -2,37 +2,27 @@
 
 I build realtime systems that connect people, robots and AI.
 
-R&D Engineer at [ATR](https://www.atr.jp/index_e.html) (Kyoto, Japan) · Full-stack web engineer · Cybernetic avatars, human-robot interaction, teleoperation.
+**Osaka Expo 2025:** the teleoperation platform I work on ran 10 robots at once in the ["Future of Life"](https://www.expo2025.or.jp/en/expo-archive/project/ishiguro/) pavilion: 184 consecutive days, 9:00–20:00, 2,000+ hours of uptime.
 
-## What I work on
+## R&D Engineer, [ATR](https://www.atr.jp/index_e.html) (Kyoto)
 
-**Cybernetic Avatar Platform (CAPF)** — A web platform for operating robots and cybernetic avatars remotely. Built under Japan's [Moonshot R&D Program](https://www.jst.go.jp/moonshot/en/program/goal1/). Runs on AWS. I write the frontend (Vue, JavaScript), the realtime connection to the robots (WebSocket, WebRTC), and tooling around the platform.
+- **Cybernetic Avatar Platform**: web platform for operating robots remotely, part of Japan's [Moonshot](https://www.jst.go.jp/moonshot/en/program/goal1/) program, on AWS. I build the frontend (Vue), the realtime link to the robots (WebSocket, WebRTC) and the operators' control panels.
+- **Voice AI on a moving robot**: connected OpenAI's realtime voice models to a mobile robot, so it holds spoken conversations while it moves.
+- **Research**: paper in progress on operators' sense of agency in teleoperated avatars.
+- **ATR Excellent Research Award** (FY2025), 1 of 17 selected from the project team.
 
-CAPF ran at [Osaka Expo 2025](https://www.expo2025.or.jp/en/) in the ["Future of Life"](https://www.expo2025.or.jp/en/expo-archive/project/ishiguro/) pavilion directed by Prof. Hiroshi Ishiguro. 10 teleoperated robots operating simultaneously, 9:00–20:00 daily, 184 consecutive days, 2,000+ hours of uptime.
+## Before
 
-**Voice AI on a moving robot** — Connected OpenAI's realtime voice models to a mobile robot, so it can hold spoken conversations while it moves.
-
-**Operator interfaces** — The control panels operators use to run the robots and avatars. These days I build them with Claude Code.
-
-**Research** — Writing a paper on sense of agency in teleoperated avatars.
-
-Received ATR's Excellent Research Award (FY2025), 1 of 17 selected from the project team.
-
-## Past roles
-
-- **Sourcerers** — Built React and Node.js applications. Serverless backend.
-- **Higia Health Technology** — Worked on a medical image viewer built on top of [OHIF](https://ohif.org/) (open source). React + Django. Browser-based diagnostic tool used in clinical environments. Contributed to frontend and backend across the stack. TDD.
+- **Higia Health Technology**: browser-based medical image viewer used in clinics, built on [OHIF](https://ohif.org/) (React, Django), test-driven.
+- **Sourcerers**: React and Node.js apps with a serverless backend.
 
 ## Stack
 
-JavaScript, TypeScript, Vue, React, Node.js, Python, Django, WebSocket, WebRTC, OpenAI Realtime API, AWS, Docker, Linux
-
-## Links
-
-- [LinkedIn](https://www.linkedin.com/in/edilson-morais)
-- moraisbritoedilson@gmail.com
+TypeScript, JavaScript, Vue, React, Node.js, Python, Django · WebSocket, WebRTC · OpenAI Realtime API · AWS, Docker, Linux
 
 ## Education
 
-- M.S. Computer Science — Georgia Tech (OMSCS), starting January 2027
-- B.S. Computer Science — Universidade Estadual do Piauí (2025)
+- M.S. Computer Science, Georgia Tech (OMSCS), starting January 2027
+- B.S. Computer Science, Universidade Estadual do Piauí, 2025
+
+[LinkedIn](https://www.linkedin.com/in/edilson-morais) · moraisbritoedilson@gmail.com
