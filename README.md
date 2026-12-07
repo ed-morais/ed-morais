@@ -1,16 +1,18 @@
 # Edilson Morais
 
-R&D Engineer at [ATR](https://www.atr.jp/index_e.html) (Kyoto, Japan). Full-stack web engineer. Working on cybernetic avatars, human-robot interaction, and teleoperation systems.
+I build realtime systems that connect people, robots and AI.
+
+R&D Engineer at [ATR](https://www.atr.jp/index_e.html) (Kyoto, Japan) · Full-stack web engineer · Cybernetic avatars, human-robot interaction, teleoperation.
 
 ## What I work on
 
-**Cybernetic Avatar Platform (CAPF)** — A web platform for operating robots and cybernetic avatars remotely. Built under Japan's [Moonshot R&D Program](https://www.jst.go.jp/moonshot/en/program/goal1/). Runs on AWS. I write frontend (Vue, JavaScript), backend integration (WebSocket, WebRTC), and tooling around the platform.
+**Cybernetic Avatar Platform (CAPF)** — A web platform for operating robots and cybernetic avatars remotely. Built under Japan's [Moonshot R&D Program](https://www.jst.go.jp/moonshot/en/program/goal1/). Runs on AWS. I write the frontend (Vue, JavaScript), the realtime connection to the robots (WebSocket, WebRTC), and tooling around the platform.
 
 CAPF ran at [Osaka Expo 2025](https://www.expo2025.or.jp/en/) in the ["Future of Life"](https://www.expo2025.or.jp/en/expo-archive/project/ishiguro/) pavilion directed by Prof. Hiroshi Ishiguro. 10 teleoperated robots operating simultaneously, 9:00–20:00 daily, 184 consecutive days, 2,000+ hours of uptime.
 
-**Avatar movement** — Training a model to make avatar motion look less robotic during teleoperation.
+**Voice AI on a moving robot** — Connected OpenAI's realtime voice models to a mobile robot, so it can hold spoken conversations while it moves.
 
-**Object detection** — Integrated YOLO + OpenCV into the avatar's live camera feed so the system can detect objects in real time and assist the operator.
+**Operator interfaces** — The control panels operators use to run the robots and avatars. These days I build them with Claude Code.
 
 **Research** — Writing a paper on sense of agency in teleoperated avatars.
 
@@ -23,7 +25,7 @@ Received ATR's Excellent Research Award (FY2025), 1 of 17 selected from the proj
 
 ## Stack
 
-Python, JavaScript, TypeScript, React, Node.js, Django, WebSocket, WebRTC, OpenCV, PyTorch, YOLO, AWS, Docker, Linux
+JavaScript, TypeScript, Vue, React, Node.js, Python, Django, WebSocket, WebRTC, OpenAI Realtime API, AWS, Docker, Linux
 
 ## Links
 
@@ -32,4 +34,5 @@ Python, JavaScript, TypeScript, React, Node.js, Django, WebSocket, WebRTC, OpenC
 
 ## Education
 
-B.S. Computer Science — Universidade Estadual do Piauí (2025)
+- M.S. Computer Science — Georgia Tech (OMSCS), starting January 2027
+- B.S. Computer Science — Universidade Estadual do Piauí (2025)
