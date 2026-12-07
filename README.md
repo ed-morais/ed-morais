@@ -6,7 +6,7 @@ I build realtime systems that connect people, robots and AI.
 
 ## R&D Engineer, [ATR](https://www.atr.jp/index_e.html) (Kyoto)
 
-- **Cybernetic Avatar Platform**: web platform for operating robots remotely, part of Japan's [Moonshot](https://www.jst.go.jp/moonshot/en/program/goal1/) program. Built with Vue, WebSocket and WebRTC, on AWS.
+- **Cybernetic Avatar Platform**: web platform for operating robots remotely, part of Japan's [Moonshot](https://www.jst.go.jp/moonshot/en/program/goal1/) program. Built with WebSocket and WebRTC, on AWS.
 - **Voice AI on a moving robot**: connected OpenAI's realtime voice models to a mobile robot, so it holds spoken conversations while it moves.
 - **Research**: paper in progress on operators' sense of agency in teleoperated avatars.
 - **ATR Excellent Research Award** (FY2025), 1 of 17 selected from the project team.
@@ -18,7 +18,7 @@ I build realtime systems that connect people, robots and AI.
 
 ## Stack
 
-TypeScript, JavaScript, Vue, React, Node.js, Python, Django · WebSocket, WebRTC · OpenAI Realtime API · AWS, Docker, Linux
+React, TypeScript, JavaScript, Node.js, Python, Django · WebSocket, WebRTC · OpenAI Realtime API · AWS, Docker, Linux
 
 ## Education
 
