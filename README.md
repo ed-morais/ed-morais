@@ -22,7 +22,7 @@ React, TypeScript, JavaScript, Node.js, Python, Django · WebSocket, WebRTC · O
 
 ## Education
 
-- M.S. Computer Science, Georgia Tech (OMSCS), starting January 2027
+- M.S. Computer Science, Georgia Tech (OMSCS), 2027
 - B.S. Computer Science, Universidade Estadual do Piauí, 2025
 
 [LinkedIn](https://www.linkedin.com/in/edilson-morais) · moraisbritoedilson@gmail.com
